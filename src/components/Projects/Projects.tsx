@@ -5,11 +5,12 @@ import Reveal from "../common/Reveal";
 
 const projects = [
   {
-    src: "/projects/shiftmate-roster.webp",
-    title: "ShiftMate",
-    role: "Mobile · Current product",
+    src: "/projects/shiftlet-roster.webp",
+    link: "https://shiftlet-calendar.vercel.app/",
+    title: "Shiftlet",
+    role: "Mobile + Web · Live product",
     summary:
-      "Offline-first shift calendar for Malaysian rotating-shift workers — rotations, overtime, public holidays, and rest days on device. Expo and React Native, SQLite locally, Zustand on the client, optional Plus backup with Supabase.",
+      "Offline-first shift calendar for Malaysian rotating-shift workers — rotation patterns, overtime, paydays, public holidays, and leave on device. Now on web too, with home-screen widgets, PDF/CSV work reports, overtime analytics, calendar sync, and optional Free/Plus cloud backup.",
     stack: ["Expo", "React Native", "Zustand", "SQLite", "Supabase"],
     featured: true,
   },

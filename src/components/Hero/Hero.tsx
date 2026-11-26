@@ -109,10 +109,11 @@ const Hero = () => {
           />
           <p className={styles.brand}>Lokman Khodziri</p>
           <p className={styles.eyebrow}>Currently shipping</p>
-          <h1 className={styles.headline}>Building ShiftMate</h1>
+          <h1 className={styles.headline}>Building Shiftlet</h1>
           <p className={styles.support}>
-            An offline-first shift calendar for Malaysian rotating schedules —
-            plus fullstack web products from API to interface.
+            An offline-first shift calendar for Malaysian rotating schedules,
+            now on mobile and web — plus fullstack products from API to
+            interface.
           </p>
           <div className={styles.ctaGroup}>
             <a href="#projects" className={styles.primaryButton}>

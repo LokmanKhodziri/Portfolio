@@ -10,7 +10,7 @@ const Contact: React.FC = () => {
           <p className="sectionEyebrow">Contact</p>
           <h2 className="sectionTitle">Let’s build something solid</h2>
           <p className="sectionSubtitle">
-            Currently shipping ShiftMate. Open to fullstack conversations,
+            Currently shipping Shiftlet. Open to fullstack conversations,
             freelance builds, and collaborations.
           </p>
         </div>
