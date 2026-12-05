@@ -1,0 +1,131 @@
+.container {
+  padding: 4.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.layout {
+  max-width: var(--work-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: grid;
+  gap: 2.75rem;
+}
+
+.groupTitle {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin-bottom: 1.1rem;
+}
+
+.entries {
+  list-style: none;
+  margin: 0 0 2.25rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.entryHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.entryTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.entryOrg {
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.entryDate {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.entryDetail {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.actions {
+  margin-top: 0.25rem;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.35rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--btn-text);
+  border: 1px solid var(--accent);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform 0.2s var(--ease),
+    background 0.2s var(--ease),
+    border-color 0.2s var(--ease);
+}
+
+.primaryButton:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.actionNote {
+  margin-top: 0.85rem;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.actionNote a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.actionNote a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+@media (min-width: 640px) {
+  .layout {
+    padding-inline: 1.75rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .layout {
+    grid-template-columns: minmax(0, 1.6fr) minmax(16rem, 1fr);
+    gap: 3.5rem;
+  }
+}
+
+@media (min-width: 960px) {
+  .container {
+    padding: 5.5rem 0;
+  }
+}

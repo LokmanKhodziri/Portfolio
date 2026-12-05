@@ -10,7 +10,7 @@ import githubLight from "../../assets/github-light.svg";
 import githubDark from "../../assets/github-dark.svg";
 import linkedinLight from "../../assets/linkedin-light.svg";
 import linkedinDark from "../../assets/linkedin-dark.svg";
-import CV from "../../assets/Lokman_Resume_V8.pdf";
+import CV from "../../assets/Lokman-Khodziri-Fullstack-Developer-Resume.pdf";
 
 function ThemeIcons({
   light,
@@ -64,6 +64,7 @@ const Hero = () => {
           <div className={styles.navLinks}>
             <a href="#projects">Work</a>
             <a href="#skills">Stack</a>
+            <a href="#resume">Resume</a>
             <a href="#contact">Contact</a>
           </div>
           <div className={styles.navActions}>
@@ -119,7 +120,11 @@ const Hero = () => {
             <a href="#projects" className={styles.primaryButton}>
               View work
             </a>
-            <a href={CV} download className={styles.secondaryButton}>
+            <a
+              href={CV}
+              download="Lokman-Khodziri-Fullstack-Developer-Resume.pdf"
+              className={styles.secondaryButton}
+            >
               Download resume
             </a>
           </div>
