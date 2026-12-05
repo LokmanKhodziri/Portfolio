@@ -24,7 +24,7 @@
   flex-direction: column;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 16px;
   overflow: hidden;
   text-decoration: none;
   color: inherit;
@@ -35,12 +35,14 @@
   transition:
     border-color 0.25s var(--ease),
     transform 0.25s var(--ease),
+    box-shadow 0.25s var(--ease),
     background 0.25s var(--ease);
 }
 
 .projectsContainer :global(.projectCard:hover) {
   border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
   transform: translateY(-3px);
+  box-shadow: 0 18px 38px -26px rgba(20, 23, 28, 0.45);
 }
 
 .projectsContainer :global(article.projectCard) {
@@ -56,27 +58,47 @@
 }
 
 .projectsContainer :global(.projectMedia) {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
+  padding: 0.9rem;
   border-bottom: 1px solid var(--border);
-  background: var(--bg-deep);
+  background:
+    radial-gradient(
+      130% 120% at 12% 0%,
+      color-mix(in srgb, var(--accent) 13%, transparent),
+      transparent 58%
+    ),
+    var(--bg-deep);
 }
 
 .projectsContainer :global(.projectMedia img) {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  transition: transform 0.45s var(--ease);
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border: 1px solid color-mix(in srgb, var(--border) 72%, transparent);
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 18px 36px -22px rgba(20, 23, 28, 0.42);
+  transition:
+    transform 0.45s var(--ease),
+    box-shadow 0.45s var(--ease);
 }
 
 .projectsContainer :global(.projectCard:hover .projectMedia img) {
-  transform: scale(1.04);
+  transform: translateY(-2px) scale(1.015);
+  box-shadow: 0 22px 42px -22px rgba(20, 23, 28, 0.5);
 }
 
 .projectsContainer :global(.projectBody) {
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
-  padding: 1.15rem 1.2rem 1.35rem;
+  padding: 1.2rem 1.2rem 1.35rem;
   flex: 1;
 }
 
@@ -88,11 +110,17 @@
 }
 
 .projectsContainer :global(.projectRole) {
-  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.55rem;
+  font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  line-height: 1;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
 }
 
 .projectsContainer :global(.projectArrow) {
@@ -112,13 +140,21 @@
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text);
+  transition: color 0.25s var(--ease);
+}
+
+.projectsContainer :global(.projectCard:hover .projectBody h3) {
+  color: var(--accent);
 }
 
 .projectsContainer :global(.projectBody p) {
+  display: -webkit-box;
+  overflow: hidden;
   font-size: 0.95rem;
   line-height: 1.65;
   color: var(--text-muted);
-  flex: 1;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
 }
 
 .projectsContainer :global(.projectStack) {
@@ -126,8 +162,8 @@
   flex-wrap: wrap;
   gap: 0.4rem;
   list-style: none;
-  margin: 0.35rem 0 0;
-  padding: 0;
+  margin: auto 0 0;
+  padding: 0.35rem 0 0;
 }
 
 @media (min-width: 720px) {
@@ -147,20 +183,15 @@
   }
 
   .projectsContainer :global(.projectCard[data-featured="true"] .projectMedia) {
+    aspect-ratio: auto;
+    padding: 1.5rem;
     border-bottom: none;
     border-right: 1px solid var(--border);
-    background: #dce8e4;
-    display: flex;
-    align-items: center;
-    justify-content: center;
   }
 
   .projectsContainer :global(.projectCard[data-featured="true"] .projectMedia img) {
-    height: 100%;
-    min-height: 320px;
-    aspect-ratio: auto;
-    object-fit: contain;
-    object-position: center;
+    max-width: 100%;
+    max-height: 100%;
   }
 
   .projectsContainer :global(.projectCard[data-featured="true"] .projectBody) {

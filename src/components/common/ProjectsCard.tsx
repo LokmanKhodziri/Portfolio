@@ -44,7 +44,7 @@ const ProjectsCard: React.FC<ProjectsCardProps> = ({
           ) : null}
         </div>
         <h3>{title}</h3>
-        <p>{summary}</p>
+        <p title={summary}>{summary}</p>
         <ul className="projectStack">
           {stack.map((item) => (
             <li key={item}>

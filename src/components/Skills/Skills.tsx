@@ -46,7 +46,7 @@ function MarqueeRow({
 }
 
 function Skills() {
-  const [grouped, setGrouped] = useState(true);
+  const [grouped, setGrouped] = useState(false);
 
   const toggleGrouped = () => {
     startTransition(() => {

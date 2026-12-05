@@ -15,13 +15,39 @@ const projects = [
     featured: true,
   },
   {
+    src: "/projects/merapu-developer.webp",
+    link: "https://merapu-developer.vercel.app/",
+    title: "Merapu Developer",
+    role: "Studio · Live site",
+    summary:
+      "Independent app studio site and home for Shiftlet and Musafir-Go — editorial case studies, product storytelling, and a custom responsive design system. Hand-built with semantic HTML, CSS, and a small vanilla JS layer, deployed statically on Vercel.",
+    stack: ["HTML5", "CSS3", "JavaScript", "Vercel"],
+  },
+  {
     src: "/projects/musafirgo.webp",
     link: "https://musafirgo.vercel.app/",
     title: "Musafir-Go",
     role: "Fullstack · Live product",
     summary:
-      "Muslim-friendly travel planner with day-by-day itineraries, maps, prayer times, and nearby halal spots. Next.js frontend backed by an Express + Prisma API with Google/GitHub OAuth.",
-    stack: ["Next.js", "Express.js", "Prisma", "OAuth"],
+      "Muslim-friendly travel planner with day-by-day itineraries, prayer times, nearby mosques and halal spots, group expenses, and offline-first maps. Installable PWA plus an Android Play Store build, backed by an Express + Prisma API on Neon Postgres.",
+    stack: ["Next.js", "Express.js", "Prisma", "Neon", "MapLibre", "Tailwind CSS"],
+  },
+  {
+    src: "/projects/caripart.webp",
+    link: "https://caripart.vercel.app/",
+    title: "CariPart",
+    role: "Fullstack · Live product",
+    summary:
+      "PC parts price comparison for Malaysian marketplaces. Import Shopee and Lazada exports, normalize messy titles into canonical parts, review unmatched listings, and track MYR price trends and MSRP margins across platforms.",
+    stack: [
+      "Next.js",
+      "Clerk",
+      "MongoDB",
+      "Prisma",
+      "TanStack Query",
+      "Zod",
+      "Tremor",
+    ],
   },
   {
     src: "/projects/service-flow.webp",
@@ -30,25 +56,25 @@ const projects = [
     role: "Fullstack · SaaS",
     summary:
       "Operations platform for field-service businesses — customers, scheduled jobs, invoice PDFs, Stripe Checkout, and multi-tenant RBAC. NestJS API with a Next.js shell, PostgreSQL via Prisma, and unit + e2e tests.",
-    stack: ["NestJS", "Next.js", "Prisma", "Stripe"],
+    stack: ["NestJS", "Next.js", "PostgreSQL", "Prisma", "Stripe", "Vitest"],
+  },
+  {
+    src: "/projects/expense-tracker.webp",
+    link: "https://github.com/LokmanKhodziri/capstone_project",
+    title: "ExpenseTracker",
+    role: "Fullstack · Capstone",
+    summary:
+      "Expense tracking app from a Java full-stack programme — React client on a Spring Boot + MySQL API, with JWT/BCrypt auth, seeded admin and user roles, Docker Compose, H2-backed tests, and a Jenkins CI pipeline.",
+    stack: ["Spring Boot", "Java", "MySQL", "React", "Docker", "Jenkins"],
   },
   {
     src: "/projects/bebilis.webp",
     link: "https://demo-bebilis-yard.vercel.app/",
     title: "Bebilis Yard Demo",
-    role: "Frontend · Demo",
+    role: "Client work · Demo",
     summary:
-      "Marketing demo for Bebilis Yard — responsive layout, reusable UI pieces, and product-focused presentation built to ship cleanly across devices.",
-    stack: ["React", "Responsive UI"],
-  },
-  {
-    src: "/projects/caripart.webp",
-    link: "https://caripart.vercel.app/",
-    title: "CariPart",
-    role: "Fullstack · Ongoing",
-    summary:
-      "PC parts price comparison for Malaysian marketplaces. Import Shopee and Lazada exports, normalize messy product titles into canonical parts, and track MYR price trends for GPUs, CPUs, and RAM.",
-    stack: ["Next.js", "Prisma", "TanStack Query"],
+      "Marketing demo for a real resort client — mobile-first pages for rooms, activities, gallery, and location, with WhatsApp booking. Built as a reusable React + Vite frontend deployed on Vercel.",
+    stack: ["React", "TypeScript", "Vite", "Tailwind CSS"],
   },
 ];
 
